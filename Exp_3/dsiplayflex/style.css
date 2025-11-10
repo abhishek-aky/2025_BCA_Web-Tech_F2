@@ -1,0 +1,43 @@
+.parent{
+    height: 1000px;
+    width:800px;
+    border: 2px dashed black;
+    padding: 10px;
+    margin:10px;
+    /* background-image: url('../Assets/Hatim.jpg'); */
+    background-color: aqua;
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    align-items:center;
+}
+.child{
+    height: 50px;
+    width: 80px;
+    border:1px dashed red;
+    padding:10px;
+    margin: 5px;
+}
+#fst{
+    background-color: tomato;
+}
+
+#snd{
+    background-color: chartreuse;
+}
+#trd{
+    background-color: darkgoldenrod;
+}
+#frth{
+    background-color: deeppink;
+}
+#fifth{
+    background-color: purple;
+}
+
+@media screen and (max-width : 720px){
+    div{
+        background-color: violet;
+        width:auto
+    }
+}

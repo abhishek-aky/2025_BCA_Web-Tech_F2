@@ -1,0 +1,18 @@
+.parent{
+    height: 100vh;
+    width:100vw;
+    border:2px solid black;
+    background-color: springgreen;
+}
+#outer{
+    font-size: 25px;
+}
+#trda{
+    font-size: 4em;
+}
+#trdb{
+    font-size: 10em;
+}
+*{
+    margin:20px;
+}

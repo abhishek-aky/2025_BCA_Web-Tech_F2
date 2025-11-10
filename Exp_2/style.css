@@ -1,0 +1,50 @@
+*{
+    margin:0;
+    padding: 0;
+}
+div{
+    height:400px; /*yeh height hai*/
+    width:600px;
+    border: 2px solid black;
+    margin: 50px;
+    padding: 200px;
+    font-size:100px;
+    color: white;
+    /* border-radius: 50px; */
+    background-color:tomato;
+    border-radius: 25%;
+}
+
+div:hover{      /*hover psedo class*/
+    font-size:150px;
+    color: wheat;
+    cursor: pointer;
+    height:800px;
+    width: 1200px;
+    border: 5px dotted springgreen;
+    background-color:mediumvioletred;
+}
+button{ 
+    border: 2px solid black;
+    height:300px;
+    width:400px;
+    border-radius: 75%;
+    font-size: 40px;
+    background-color: springgreen;
+}
+
+
+button:active{ /*active pseudo class*/
+    background-color: turquoise;
+    cursor: pointer;
+}
+input{
+    border: 5px solid black;
+    background-color:royalblue;
+    height:50px;
+    width:200px;
+    color: white;
+}
+input:focus{ /* focus pseudo classes*/
+    background-color: magenta;
+}
